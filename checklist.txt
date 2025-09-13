@@ -1,0 +1,5 @@
+Python version: 3.x (confirmed working)
+Virtual environment: Active
+Django version: 5.x (confirmed working)
+Runserver: Working as expected
+Git remote: Set successfully
